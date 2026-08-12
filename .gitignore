@@ -18,3 +18,4 @@ CONTEXT.md
 /tmp/
 .codegraph/
 .reports/
+.DS_Store
